@@ -1,0 +1,19 @@
+LSOA polygons loaded (EW): 35,672 | Invalid geometries fixed: 1
+Greater London LSOAs retained (33 boroughs): 5,042
+Crime CSV files used (2025-11 to 2026-10): 24 (excluded 2025-10 for exact 12-month window)
+Crime rows -> raw: 1,116,770 | after ID dedup: 1,113,291 | valid coords: 1,112,653
+Crime points matched within Greater London LSOAs: 1,107,664
+Population columns matched -> code: 'geography code' | total: 'Residence type: Total; measures: Value'
+LSOAs after population merge (pop > 0): 5,042
+Stops -> raw: 436,016 | active transit matched in London: 23,108
+Global Moran's I (crime_rate_1k): I = 0.4216, E[I] = -0.0002, z_sim = 56.17, p_sim = 0.0010
+LISA cluster counts (p < 0.05):
+lisa_cluster
+Not Significant         4078
+LL (Coldspot)            511
+HH (Hotspot)             276
+LH (Spatial Outlier)     122
+HL (Spatial Outlier)      55
+OLS   -> beta=3.2875, R2=0.1201, AIC=66604.38, resid Moran's I=0.3731 (p=0.0010)
+LAG   -> beta=2.3602, rho=0.6044, pseudo-R2=0.4065, AIC=65096.45, resid Moran's I=0.3549 (p=0.0010)
+ERROR -> beta=2.2311, lambda=0.6273, pseudo-R2=0.1201, AIC=65167.00, resid Moran's I=-0.0158 (p=0.0080)

@@ -1,0 +1,5 @@
+﻿data/raw/
+*.gpkg
+__pycache__/
+*.pyc
+.DS_Store
